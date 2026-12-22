@@ -5,3 +5,25 @@
 /.vscode/
 *.user
 CMakeUserPresets.json
+
+# IDE / OS
+.idea/
+.DS_Store
+Thumbs.db
+
+# Secrets and local settings
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.p12
+*.pfx
+
+# Logs, captures, release packages and debug symbols
+*.log
+*.etl
+*.pcap
+*.pcapng
+*.zip
+*.pdb
