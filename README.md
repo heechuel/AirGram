@@ -5,7 +5,7 @@ macOS 화면을 Windows 2-in-1 노트북에서 무선으로 받아 보여 주고
 | | |
 |---|---|
 | **Version** | v2.0.0 |
-| **Development** | 2026.12.06 – 2026.12.16 |
+| **Development** | 2026.12 |
 | **Type** | 개인 프로젝트 |
 | **Platform** | macOS ↔ Windows |
 
@@ -286,5 +286,3 @@ UxPlay를 사용하므로 프로젝트 전체는 GPL-3.0을 따릅니다. 저장
 - nlohmann/json
 
 RPiPlay와 shairplay는 UxPlay의 기반이 된 관련 프로젝트입니다. FairPlay 처리에는 UxPlay에 포함된 playfair를 사용했으며, 해당 코드는 수정하지 않았습니다. 각 구성 요소의 라이선스 및 고지 사항은 해당 프로젝트와 실제 빌드 설정을 기준으로 확인해야 합니다.
-
-AirPlay, Mac, macOS는 Apple Inc.의 상표이며 Windows는 Microsoft Corporation의 상표입니다. 본 프로젝트는 Apple 또는 Microsoft와 관련이 없는 비공식 개인 프로젝트입니다.
