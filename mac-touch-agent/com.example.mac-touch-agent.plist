@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<!-- Example LaunchAgent: starts mac-touch-agent at login. Replace YOU (two paths and the log) with your
+     user name: launchd does not expand ~. The log stays in your own Library, not in shared /tmp. -->
+<plist version="1.0">
+<dict>
+  <key>Label</key>
+  <string>com.example.mac-touch-agent</string>
+  <key>ProgramArguments</key>
+  <array>
+    <string>/Users/YOU/bin/mac-touch-agent</string>
+    <string>--persist</string>
+  </array>
+  <key>RunAtLoad</key>
+  <true/>
+  <key>KeepAlive</key>
+  <dict>
+    <key>SuccessfulExit</key>
+    <false/>
+  </dict>
+  <key>ProcessType</key>
+  <string>Interactive</string>
+  <key>StandardOutPath</key>
+  <string>/Users/YOU/Library/Logs/mac-touch-agent.log</string>
+  <key>StandardErrorPath</key>
+  <string>/Users/YOU/Library/Logs/mac-touch-agent.log</string>
+</dict>
+</plist>

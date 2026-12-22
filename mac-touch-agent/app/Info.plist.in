@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<!-- Template for MacTouchAgent.app/Contents/Info.plist; build-app.sh fills in @VERSION@ and @BUNDLE_ID@. -->
+<plist version="1.0">
+<dict>
+  <key>CFBundleDevelopmentRegion</key>
+  <string>ko</string>
+  <key>CFBundleExecutable</key>
+  <string>MacTouchAgent</string>
+  <key>CFBundleIdentifier</key>
+  <string>@BUNDLE_ID@</string>
+  <key>CFBundleInfoDictionaryVersion</key>
+  <string>6.0</string>
+  <key>CFBundleName</key>
+  <string>MacTouchAgent</string>
+  <key>CFBundleDisplayName</key>
+  <string>MacTouchAgent</string>
+  <key>CFBundlePackageType</key>
+  <string>APPL</string>
+  <key>CFBundleShortVersionString</key>
+  <string>@VERSION@</string>
+  <key>CFBundleVersion</key>
+  <string>@VERSION@</string>
+  <key>LSMinimumSystemVersion</key>
+  <string>12.0</string>
+  <!-- Menu bar only: no Dock icon, no main menu, no window. -->
+  <key>LSUIElement</key>
+  <true/>
+  <key>NSHighResolutionCapable</key>
+  <true/>
+  <key>NSHumanReadableCopyright</key>
+  <string>my-airplay-receiver touch / pen agent</string>
+  <!-- macOS 15+: shown in the Local Network permission prompt (UDP from the Windows receiver). -->
+  <key>NSLocalNetworkUsageDescription</key>
+  <string>Windows의 my-airplay-receiver가 보내는 터치·펜 입력(UDP 47800)을 받기 위해 로컬 네트워크에 접근합니다.</string>
+</dict>
+</plist>

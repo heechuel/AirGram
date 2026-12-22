@@ -1,0 +1,23 @@
+{
+  "name": "my-airplay-receiver",
+  "version-string": "2.0.0",
+  "description": "Personal AirPlay receiver for Windows",
+  "license": "GPL-3.0-or-later",
+  "builtin-baseline": "917aa2532a5b0cbdd369000f884c62a74c41b683",
+  "dependencies": [
+    "spdlog",
+    "nlohmann-json",
+    "openssl",
+    "libplist",
+    "pthreads",
+    {
+      "name": "imgui",
+      "features": [ "dx11-binding", "win32-binding" ]
+    },
+    {
+      "name": "ffmpeg",
+      "default-features": false,
+      "features": [ "avcodec", "swresample", "swscale" ]
+    }
+  ]
+}

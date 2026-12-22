@@ -1,0 +1,2 @@
+# Built and used on macOS: keep LF everywhere (a CRLF build-app.sh does not run).
+* text=auto eol=lf
